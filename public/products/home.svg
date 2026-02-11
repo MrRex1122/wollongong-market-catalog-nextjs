@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Home and kitchen visual</title>
+  <desc id="desc">Stylized shelf and ceramic shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5e4cb" />
+      <stop offset="100%" stop-color="#dcc39f" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#bg)" />
+  <rect x="72" y="298" width="580" height="18" rx="9" fill="#6a4e33" />
+  <rect x="114" y="222" width="94" height="76" rx="14" fill="#fff0db" stroke="#6a4e33" stroke-width="8" />
+  <ellipse cx="272" cy="246" rx="48" ry="36" fill="#fff0db" stroke="#6a4e33" stroke-width="8" />
+  <path d="M340 300 C340 250 375 220 424 220 C473 220 508 250 508 300" fill="#fff0db" stroke="#6a4e33" stroke-width="8" />
+  <rect x="545" y="202" width="68" height="96" rx="10" fill="#fff0db" stroke="#6a4e33" stroke-width="8" />
+  <text x="52" y="430" font-size="44" font-family="Verdana, sans-serif" font-weight="700" fill="#503721">
+    Home + Kitchen
+  </text>
+</svg>

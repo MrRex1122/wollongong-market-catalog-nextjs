@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Surf essentials visual</title>
+  <desc id="desc">Stylized wave illustration in ocean colors.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ddf7ff" />
+      <stop offset="100%" stop-color="#8ddbef" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#bg)" />
+  <path d="M0 320 C120 280 220 360 330 330 C430 302 530 210 720 276 L720 480 L0 480 Z" fill="#247b93" opacity="0.82" />
+  <path d="M35 286 C140 226 260 300 380 268 C500 238 620 146 720 188" fill="none" stroke="#ffffff" stroke-width="20" opacity="0.8" />
+  <path d="M520 250 C548 180 612 146 684 166" fill="none" stroke="#eaffff" stroke-width="14" opacity="0.9" />
+  <text x="52" y="430" font-size="44" font-family="Verdana, sans-serif" font-weight="700" fill="#0b3440">
+    Surf Essentials
+  </text>
+</svg>

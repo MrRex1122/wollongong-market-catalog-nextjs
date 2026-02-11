@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Outdoor gear visual</title>
+  <desc id="desc">Stylized mountain and compass graphic on warm background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe3bf" />
+      <stop offset="100%" stop-color="#ffb56a" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#bg)" />
+  <circle cx="568" cy="122" r="72" fill="#ff7d2a" opacity="0.35" />
+  <path d="M90 360 L260 170 L360 295 L455 200 L630 360 Z" fill="#8f5f2a" opacity="0.52" />
+  <circle cx="220" cy="180" r="56" fill="#173d3a" opacity="0.9" />
+  <path d="M220 132 L234 180 L220 228 L206 180 Z" fill="#ffe7c4" />
+  <path d="M172 180 L220 194 L268 180 L220 166 Z" fill="#ffe7c4" />
+  <text x="52" y="430" font-size="44" font-family="Verdana, sans-serif" font-weight="700" fill="#173d3a">
+    Outdoor Gear
+  </text>
+</svg>
